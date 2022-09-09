@@ -1,6 +1,6 @@
 Restoring your old JourneyMap waypoints may be difficult depending on your luck and your skills.
 
-JourneyMap developer plans to bring an easy way to migrate the data, but it's not there yet. That's why we need to do everything manually.
+JourneyMap developer is aware of this limitation and plans to bring an easy way to migrate the data. But it's not there yet. That's why we need to do everything manually.
 
 ### Step 1
 
