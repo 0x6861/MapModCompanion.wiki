@@ -14,7 +14,7 @@ Here's what we're looking for:
 [MapModCompanion] Sending world id to %your_name% (channel: %any%): WorldId.Numeric{id=1337}.
 ```
 
-⚠️ Hint for the server administrator: If you're running your server behind BungeeCord, make sure you look for the world id in BungeeCord logs. This is because what you see in Spigot is just a intermediary value. BungeeCord messages you're looking for should like this: `Intercepting world id sent to ...`
+⚠️ Hint for the server administrator: If you're running your server behind BungeeCord, make sure you look for the world id in BungeeCord logs. This is because what you see in Spigot is likely just a intermediary value. Lines you're looking for should start like this: `Intercepting world id sent to ...`
 
 See that `id=1337`? (`1337` is just an example) This is the new ID that JourneyMap uses to identify worlds on the server. You should write it down probably, we'll need it later.
 
