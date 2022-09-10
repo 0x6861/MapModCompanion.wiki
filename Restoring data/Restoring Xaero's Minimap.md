@@ -17,7 +17,7 @@ Click "Options"
 [[/Restoring data/images/xmm/en/3.webp|Screenshot with an arrow pointing at "Options" button]]
 
 
-### Step 2
+### Step 3
 Click "Make Sub-World Auto" and confirm
 
 [[/Restoring data/images/xmm/en/4.webp|Screenshot with an arrow pointing at "Make Sub-World Auto" button]]
