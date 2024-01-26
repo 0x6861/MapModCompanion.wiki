@@ -1,6 +1,10 @@
 Restoring your old waypoins and other map data is quite straightforward.
 
-> ℹ️ When you restore your data using Xaero's World Map menu, it will also be restored on the Xaero's Minimap side.
+> [!TIP] 
+> 🔗 See [related FAQ entry](https://www.modrinth.com/mod/xaeros-world-map#:~:text=why%20has%20my%20world%20map%20%22reset%22%20for%20a%20specific%20server%3F) on Xaero's World Map Modrinth page
+
+> [!NOTE] 
+> When you restore your data using Xaero's World Map menu, it will also be restored on the Xaero's Minimap side.
 
 ### Step 1
 Open your world map (<kbd>M</kbd> button by default) and click "Map switching options" at the bottom-left corner
