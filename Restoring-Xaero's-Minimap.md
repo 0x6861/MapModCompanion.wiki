@@ -1,6 +1,10 @@
 Restoring your old waypoins is quite straightforward.
 
-> ℹ️ If you also use Xaero's World Map, then you should see this article first: [[Restoring Xaero's World Map]]
+> [!TIP] 
+> 🔗 See [related FAQ entry](https://modrinth.com/mod/xaeros-minimap#:~:text=why%20are%20my%20waypoints%20no%20longer%20shown%20for%20a%20specific%20server%3F) on Xaero's Minimap Modrinth page
+
+> [!NOTE]
+> If you also use Xaero's World Map, then you should see this article first: [[Restoring Xaero's World Map]]
 >
 > When you restore your data using Xaero's World Map menu, it will also be restored on the Xaero's Minimap side.
 
