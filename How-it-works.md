@@ -40,7 +40,7 @@ Even though both VoxelMap and JourneyMap use the same channel, [the structure of
 
 Xaero's mods (both Minimap and WorldMap) utilize their own channels to send world information using a structure called `LevelMapProperties`. At the time of writing, this structure's contains only one field, `id`, which serves a similar purpose to that of the `worldinfo:world_id`.
 
-Xaero's mods don't follow the standard request-response pattern commonly used in such scenarios. The server side of the mod sends the world identifier to the client as soon as the client starts listening to this channel. Due to limitations in the Bukkit API, we can't tell which channels the client has registered, so we send the LevelMapProperties packet to all clients.
+Xaero's mods don't follow the standard request-response pattern commonly used in such scenarios. The server side of the mod sends the world identifier to the client as soon as the client starts listening to this channel. Due to limitations, when we're behind the proxy we can't tell which channels the client has registered, so we send the LevelMapProperties packet to all clients.
 
 
 ## Why you should install the plugin on the proxy side
