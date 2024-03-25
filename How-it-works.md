@@ -34,7 +34,7 @@ MapModCompanion communicates with compatible mods using [Plugin channels](https:
 
 Recent versions of JourneyMap and VoxelMap have been utilizing the `worldinfo:world_id` channel to query the world's identifier where the player is currently located. If a server-side mod to this query is installed, it replies the client with the necessary identifier.
 
-Even though both VoxelMap and JourneyMap use the same channel, [the structure of their packets differs across versions](https://github.com/turikhay/MapModCompanion/issues/8#issuecomment-1492147767). The creator of this plugin, turikhay, suggested to the VoxelMap developers ([accept Discord invite first](https://modrinth.com/mod/voxelmap-updated), [link to the first message](https://discord.com/channels/485518177191854110/930283670592450613/1017351537208598568)) that they adopt a unified standard. Since one of the releases for 1.19.2, VoxelMap has been using the same format as JourneyMap.
+Even though both VoxelMap and JourneyMap use the same channel, [the structure of their packets differs across versions](https://github.com/turikhay/MapModCompanion/issues/8#issuecomment-1492147767). The creator of this plugin, turikhay, suggested to the VoxelMap developers ([accept Discord invite first](https://modrinth.com/mod/voxelmap-updated), [link to the first message](https://discord.com/channels/485518177191854110/930283670592450613/1017351537208598568)) that they adopt a unified standard. Since one of the releases for 1.19.2, VoxelMap for Fabric has been using the same format as JourneyMap.
 
 ### Xaero's mods
 
