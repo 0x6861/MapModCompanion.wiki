@@ -2,7 +2,17 @@
 
 This plugin doesn't provide full feature support for VoxelMap, JourneyMap and Xaero mods.
 
-If you want full support, you may want to switch to Forge/Fabric and then install these mods on the server side.
+That being said, **MapModCompanion doesn't provide** the following features:
+
+* Updating your maps from the server,
+* and sharing them between players;
+* Custom waypoints;
+* Admin menu;
+* Limiting or changing client features ([#2](https://github.com/turikhay/MapModCompanion/issues/2)), like:
+* * disabling mob or player visibility;
+* * disabling mini map whatsoever.
+
+If you want full support, you may want to switch to Forge/Fabric and then install these mods on the server side. If you do this, you *will* lose Bukkit plugins support. Well, unless you're experienced enough to switch to something like [Cardboard](https://cardboardpowered.org/) and willing to contribute to that project.
 
 ## What it does solve
 
