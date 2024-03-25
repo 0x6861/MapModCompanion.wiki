@@ -1,3 +1,9 @@
+## What it doesn't solve
+
+This plugin doesn't provide full feature support for VoxelMap, JourneyMap and Xaero mods.
+
+If you want full support, you may want to switch to Forge/Fabric and then install these mods on the server side.
+
 ## What does it solve
 
 In Bungeecord/Velocity-style networks that consist of multiple servers, players may face an issue with mods like VoxelMap, JourneyMap, along with Xaero's Minimap and WorldMap. These mods sometimes struggle to accurately identify the current world of the player. This causes data from one dimension to erroneously appear in another. For instance:
