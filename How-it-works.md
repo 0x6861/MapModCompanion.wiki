@@ -4,9 +4,9 @@ This plugin doesn't provide full feature support for VoxelMap, JourneyMap and Xa
 
 That being said, **MapModCompanion doesn't provide** the following features:
 
-* Updating your maps from the server,
+* Updating maps from the server,
 * and sharing them between players;
-* Custom waypoints;
+* Custom waypoints and markers;
 * Admin menu;
 * Limiting or changing client features ([#2](https://github.com/turikhay/MapModCompanion/issues/2)), like:
 * * disabling mob or player visibility;
